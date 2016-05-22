@@ -1,6 +1,7 @@
 Header Commentary:
 
-```/import ... ;
+```/
+import ... ;
 
 /**
  * Diese Klasse fragt nach einer Zahl und rechnet die Fakultät aus und gibt sie aus.
@@ -8,7 +9,7 @@ Header Commentary:
  * @author Lukas Luboschik
  * @author Konstantin Kühn
  * Jeder Editor trägt sich als author in den Header ein
- */ /```
+ */ ```
 
 
 Method Commentary:
