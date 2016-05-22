@@ -1,6 +1,6 @@
 Header Commentary:
 
-```import ... ;
+```/import ... ;
 
 /**
  * Diese Klasse fragt nach einer Zahl und rechnet die Fakultät aus und gibt sie aus.
@@ -8,13 +8,14 @@ Header Commentary:
  * @author Lukas Luboschik
  * @author Konstantin Kühn
  * Jeder Editor trägt sich als author in den Header ein
- */```
+ */ /```
 
 
 Method Commentary:
 Beispiel aus der Java Doc.
 
-```/**
+```/
+/**
  * Returns an Image object that can then be painted on the screen. 
  * The url argument must specify an absolute {@link URL}. The name
  * argument is a specifier that is relative to the url argument. 
@@ -28,6 +29,6 @@ Beispiel aus der Java Doc.
  * @param  name the location of the image, relative to the url argument
  * @return      the image at the specified URL
  * @see         Image
- */```
+ */ /```
 
 Um einzelne Dinge zu erklären in einer Zeile verwenden wir "//".
