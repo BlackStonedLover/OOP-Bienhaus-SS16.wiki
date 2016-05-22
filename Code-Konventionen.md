@@ -9,7 +9,7 @@ import ... ;
  * @author Lukas Luboschik
  * @author Konstantin Kühn
  * Jeder Editor trägt sich als author in den Header ein
- */ ```
+ */```
 
 
 Method Commentary:
@@ -30,6 +30,6 @@ Beispiel aus der Java Doc.
  * @param  name the location of the image, relative to the url argument
  * @return      the image at the specified URL
  * @see         Image
- */ /```
+ */```
 
 Um einzelne Dinge zu erklären in einer Zeile verwenden wir "//".
